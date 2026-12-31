@@ -1,0 +1,357 @@
+route,name,area,fare,morning_time,latitude,longitude
+R01,Valencia Gate,Valencia Town,7200,07:20,31.413122,74.256383
+R01,Rehmat Chowk,Wapda Town,7200,07:17,31.436878,74.269981
+R01,Round About Abubakar Chowk,Wapda Town,7200,07:15,31.436878,74.269981
+R01,Cakes & Bakes (Wapda Town),Wapda Town,7200,07:12,31.436878,74.269981
+R01,Wapda Town Main Gate,Wapda Town,7200,07:11,31.436878,74.269981
+R01,Shoukat Khanum Hospital,Johar Town,7200,07:10,31.462577,74.279015
+R01,PCSIR,Johar Town,7200,07:09,31.462577,74.279015
+R01,Ayub Chowk,Johar Town,7200,07:08,31.462577,74.279015
+R01,Expo Center,Johar Town,7200,07:07,31.462577,74.279015
+R01,Shad-e-Wal Chowk,Johar Town,7200,07:05,31.462577,74.279015
+R01,Mian Plaza,Johar Town,7200,07:05,31.462577,74.279015
+R01,Jagawar Chowk,Johar Town,7200,07:02,31.462577,74.279015
+R01,Allah Hoo Chowk,Johar Town,7200,07:01,31.461634,74.282519
+R01,Shouk Chowk,Faisal Town,7200,07:00,31.470401,74.302731
+R01,Akbar Chowk,Faisal Town,7200,06:57,31.467621,74.306911
+R01,Aslam Chowk,College Road,7200,06:55,31.445143,74.295461
+R01,Muhammad Ali Chowk (College Road),College Road,7200,06:55,31.459037,74.302722
+R01,Lajna Chowk,College Road,7200,06:53,31.446959,74.296347
+R01,Butt Chowk (College Road),Township,7200,06:52,31.456506,74.320080
+R01,Gondal Chowk (College Road),Township,7200,06:50,31.456506,74.320080
+R01,Ghazi Chowk (College Road),Township,7200,06:50,31.456506,74.320080
+R01,Ameer Chowk,Township,7200,06:50,31.456506,74.320080
+R01,Bagaryan Chowk,Township,7200,06:46,31.456506,74.320080
+R01,Pully Stop (Township),Township,7200,06:44,31.456506,74.320080
+R01,Minhaaj University,Township,7200,06:42,31.456506,74.320080
+R01,Hamdard Chowk,Township,7200,06:42,31.456506,74.320080
+R01,Nursery Stop,Township,7200,06:40,31.456506,74.320080
+R01,Pindi Stop,Township,7200,06:40,31.456506,74.320080
+R01,Caltex Pump,Township,7200,06:39,31.461297,74.323900
+R01,Ravi Restaurant,Faisal Town,7200,06:37,31.472515,74.303870
+R01,Johar Shadi Hall,Faisal Town,7200,06:36,31.472515,74.303870
+R01,Jinnah Hospital,Faisal Town,7200,06:35,31.472515,74.303870
+R01,Marian Chowk,Model Town,7200,06:35,31.473000,74.310854
+R01,Kotha Pind,Faisal Town,7200,06:32,31.472515,74.303870
+R01,Gourmet Faisal Town,Faisal Town,7200,06:30,31.470840,74.308996
+R01,Model Town Link Road,Model Town,7200,06:28,31.473000,74.310854
+R01,Metro Store,Model Town,7200,06:28,31.473000,74.310854
+R01,G-Block Model Town,Model Town,7200,06:25,31.473000,74.310854
+R01,Dhobee Ghaat (R-Block),Model Town,7200,06:25,31.473000,74.310854
+R02,Royal Bakery,Duban Pura,7200,07:03,,
+R02,Toka Pully,Duban Pura,7200,07:02,,
+R02,Liaqat Chowk,Sabzazaar,7200,07:00,,
+R02,City Bus Terminal,Band Road,7970,06:54,31.579662,74.288876
+R02,Sheezan Factory,Bakar Mandi,7970,06:53,,
+R02,Niazi Bus Stand,Bakar Mandi,7970,06:51,,
+R02,Shera Kot,Band Road,7970,06:49,31.579662,74.288876
+R02,Band Road,Band Road,7970,06:47,31.579662,74.288876
+R02,Double Sarkan,Gulshan Ravi,7970,06:46,31.551744,74.283040
+R02,Wasa More,Gulshan Ravi,7970,06:45,31.551744,74.283040
+R02,Park More,Gulshan Ravi,7970,06:44,31.551744,74.283040
+R02,Thana Stop,Gulshan Ravi,7970,06:43,31.551744,74.283040
+R02,Moon Market,Gulshan Ravi,7970,06:42,31.551744,74.283040
+R02,Shahnai Stop,Gulshan Ravi,7970,06:41,31.551744,74.283040
+R02,CNG Pump,Gulshan Ravi,7970,06:40,31.551744,74.283040
+R03,Scheme More,Huma Block Iqbal Town,7200,07:11,31.523440,74.284967
+R03,Chowk Yateem Khana,Yateem Khana,7200,07:08,31.531933,74.287252
+R03,Punjab College,Muslim Colony,8560,07:07,,
+R03,Sodiwal,Muslim Colony,8560,07:06,,
+R03,More Samanabad,Samanabad,8560,07:04,31.544338,74.295227
+R03,Chauburjee Quarter,Samanabad,8560,07:03,31.544338,74.295227
+R03,Chauburji,Shaam Nagar,8560,07:02,31.553933,74.304593
+R03,M.A.O College,Islampura,8560,07:00,31.565420,74.295195
+R03,PSO Pump Islampura,Islampura,8560,06:48,31.565420,74.295195
+R03,National Chowk,Islampura,8560,06:47,31.565420,74.295195
+R03,Sanda Chowk,Islampura,8560,06:46,31.565420,74.295195
+R03,Abdali Chowk,Islampura,8560,06:44,31.565420,74.295195
+R03,City Shadi Hall,Islampura,8560,06:42,31.565420,74.295195
+R03,Baba Ground,Islampura,8560,06:41,31.565420,74.295195
+R03,Secretariat,Civil Court,8560,06:40,31.566271,74.300795
+R03,Nasir Bagh,Nasir Bagh,8850,06:38,31.569160,74.307082
+R03,Bhaati Chowk,Bhaatti,8850,06:36,,
+R03,Data Darbar,Bhaatti,8850,06:35,31.578932,74.303719
+R03,Yadgaar,Azadi Chowk,8850,06:33,31.587486,74.306766
+R03,Timber Market,Ravi Road,8850,06:32,31.594494,74.302139
+R03,Niazi Chowk,Khalid Park,8850,06:30,31.579107,74.290863
+R03,Khokhar Stop,Khokhar Town,8850,06:22,,
+R03,Munshi Hospital,Khokhar Town,8850,06:15,31.576405,74.287689
+R03,Corporation Chowk,Islampura,8560,06:10,31.565719,74.293771
+R04,Wapda Town Phase II,Abdul Sattar Edhi Road,5720,07:25,31.453873,74.238765
+R04,Old Campus,Ali Town,5720,07:20,31.464321,74.243826
+R04,Ali Town Station,Ali Town,5720,07:19,31.464321,74.243826
+R04,Cakes & Bakes Raiwind Road,Judicial Colony,5720,07:18,31.467645,74.244553
+R04,Thokar Niaz Baig,Thokar Niaz Baig,5720,07:15,31.481017,74.238238
+R04,Multan Chungi-1,Kamran Block (Allama Iqbal Town),7200,07:07,,
+R04,Mandi Stop,Kamran Block (Allama Iqbal Town),7200,07:06,,
+R04,Awan Town,Kamran Block (Allama Iqbal Town),7200,07:05,31.503310,74.268284
+R04,Kharak Stop,Nishtar Block,7200,07:03,31.506777,74.274523
+R04,Kharak Nala Signal,Nishtar Block,7200,07:02,31.506777,74.274523
+R04,Karim Block Goul Chaker,Kharak Nala (Allama Iqbal Town),7200,07:00,,
+R04,Jaura Pull,Kharak Nala (Allama Iqbal Town),7200,06:59,,
+R04,Dubai Chowk,Huma Block Iqbal Town,7200,06:57,31.520852,74.285385
+R04,KFC,Allama Iqbal Town,7200,06:55,31.510786,74.288007
+R04,Kalee Kothee,Gulshan Block Iqbal Town,7200,06:54,31.509760,74.288481
+R04,Maime Bakree,Neelum Block Iqbal Town,7200,06:51,,
+R04,3 No. Stop,Neelum Block Iqbal Town,7200,06:49,,
+R04,Nadeem Shaheed Road,Pakki Thathee,7970,06:48,31.528751,74.301406
+R04,Chaudhary Colony,Chaudhry Colony,7970,06:47,31.530082,74.302520
+R04,Shabab Chowk,Chaudhry Colony,7970,06:45,31.531025,74.300958
+R04,Round About 3,Samanabad,7970,06:44,31.540320,74.302295
+R04,Masjid Khazra,Samanabad,7970,06:43,31.540320,74.302295
+R04,Round About 2,Samanabad,7970,06:42,31.540320,74.302295
+R04,Round About 1,Samanabad,7970,06:40,31.540320,74.302295
+R05,Doctor Hospital,Johar Town,7200,07:15,,
+R05,Wafaqi More,Wafaqi Colony,7200,07:12,,
+R05,Punjab College Muslim Town,Muslim Town,7200,07:10,31.513382,74.319180
+R05,Total Pump Zahoor Elahi Road,Gulberg,7200,07:08,31.511996,74.343018
+R05,M.M. Alam Road,Gulberg,7200,07:04,31.516809,74.349045
+R05,Ghalib Market,Gulberg,7200,07:03,31.512842,74.354229
+R05,Firdous Market,Gulberg,7200,06:58,31.511996,74.343018
+R05,Cavalry Ground,Cavalry Ground,7200,06:55,31.502396,74.369186
+R05,Shaami Road Cantt,Cantt.,8560,06:53,31.530547,74.361125
+R05,Alloudin Road Signal,Cantt.,8560,06:50,31.530547,74.361125
+R05,Rahat Bakery PAF Market,Cantt.,8560,06:48,31.530547,74.361125
+R05,Askari X Gate 3,Cantt.,8560,06:38,,
+R05,Askari X Round About 1,Cantt.,8560,06:33,,
+R05,Askari X Gate 2,Cantt.,8560,06:32,,
+R05,Sector F Askari X,Cantt.,8560,06:30,,
+R05,Green City Main Gate,Green City Housing Society,9735,06:25,,
+R05,Paragon Society Gate 1,Paragon Housing Society,9735,06:21,,
+R05,Bao Wala Bazaar,Burki Road Cantt,9735,06:19,,
+R05,Garrison Shooting Club,Cantt.,8560,06:17,,
+R05,Burki Round About,Cantt.,8560,06:15,,
+R05,Euro Store Cantt,Guldasht Town,8560,06:14,31.543682,74.419202
+R05,Rangers Headquarter,Zarar Shaheed Road,8560,06:12,31.541841,74.426058
+R05,Jaura Pul,Cantt.,8560,06:11,,
+R05,Gourmet Bakery Jaura Pull,Mustafaabad,8560,06:09,,
+R05,Askari IX,Cantt.,8560,06:09,31.541375,74.392008
+R05,Old Officer Colony,Sadar Cantt.,8560,06:08,31.545815,74.376347
+R05,Sadar Round About,Sadar Cantt.,8560,06:07,31.545815,74.376347
+R05,PSO Pump Dharampura,Dharampura,8560,06:06,31.552591,74.365227
+R05,Railway Phattic,Dharampura,8560,06:05,31.552591,74.365227
+R05,Gourmet Bakery Dharampura,Dharampura,8560,06:04,31.552591,74.365227
+R05,Rahat Bakery Dharampura,Dharampura,8560,06:03,31.552591,74.365227
+R05,Gymkhana Signal,Mall Road,8560,05:50,31.555497,74.332359
+R06,Packages Mall,Walton Road,8850,07:08,31.497406,74.376523
+R06,Shaheen Chowk,Walton Road,8850,07:06,31.497406,74.376523
+R06,Workshop Stop Walton Road,Walton Road,8850,07:05,31.497406,74.376523
+R06,Go Pump Walton Road,Walton Road,8850,07:03,31.497406,74.376523
+R06,Railway Academy,Walton Road,8850,07:02,31.497406,74.376523
+R06,Bank Stop Walton,Madina Colony Walton,8850,06:58,31.492173,74.366172
+R06,School Stop Walton,Boston Colony,8850,06:57,,
+R06,Qaura Stop Walton,Madina Colony,8850,06:56,31.500914,74.385009
+R06,DHA More,New Super Town,8850,06:55,31.491416,74.378285
+R06,Nishat Park,Cantt.,8850,06:50,31.495311,74.386023
+R06,R.A Bazar,Cantt.,8850,06:45,31.500219,74.385007
+R06,Askari III Stop,Cantt.,8850,06:42,31.522101,74.379035
+R06,Sooling Stop,Badian Road,8850,06:40,,
+R06,Ali Park,Badian Road,8850,06:38,31.500321,74.408825
+R06,Gourmet Bakery,Jahangir Park (Badian Road),8850,06:37,31.482689,74.395792
+R06,Nadirabad St # 1,Jahangir Park (Badian Road),8850,06:36,31.495232,74.404230
+R06,Nadirabad St # 3,Jahangir Park (Badian Road),8850,06:35,,
+R06,CNG Pump Badian Road,Jahangir Park (Badian Road),8850,06:33,,
+R06,Imam Baargah,Jahangir Park (Badian Road),8850,06:32,,
+R06,Bhatta Chowk,DHA,8850,06:30,31.480015,74.393866
+R06,Rehman Garden DHA,DHA,8850,06:29,31.480015,74.393866
+R06,Bilal Store,DHA,8850,06:28,31.480015,74.393866
+R06,Lalik Jan Signal,DHA,8850,06:27,31.480015,74.393866
+R06,Rescue Office 1122,DHA,8850,06:24,31.480015,74.393866
+R06,Lesco Office DHA,DHA,8850,06:23,31.480015,74.393866
+R06,Y-Block Signal,DHA,8850,06:21,31.480015,74.393866
+R06,AA Block DHA,Punjab Society,8850,06:19,31.458876,74.374307
+R06,Naka Stop,Punjab Society,8850,06:18,31.458876,74.374307
+R06,Total Pump X Block,DHA,8850,06:16,31.480015,74.393866
+R06,W-Block,DHA,8850,06:14,31.477507,74.376508
+R06,Adil Hospital,New Super Town,8850,06:10,31.491416,74.378285
+R07,Hanjarwal Stop,Hanjarwal,7200,07:04,31.490859,74.258045
+R07,Mansoorah,Azam Garden,7200,07:03,,
+R07,Multan Chungi,Mustafa Town,7200,07:02,31.495815,74.273474
+R07,Karim Block Market,Allama Iqbal Town,7200,06:59,31.510786,74.288007
+R07,More Bhakewal,Bheakewal,7200,06:54,,
+R07,Wahdat Colony Stop,Wahdat Colony,7200,06:53,31.515395,74.307165
+R07,Bank Stop Wahdat Colony,New Muslim Town,7200,06:52,31.501000,74.318615
+R07,Naqsha Stop,New Muslim Town,7200,06:51,31.517253,74.316236
+R07,Karmaabad Stop,Muslim Town,7200,06:50,31.513943,74.312358
+R07,Abpara Stop,Shah Kamal Colony,7200,06:48,31.525007,74.313152
+R07,More Muslim Town,Muslim Town,8560,06:47,31.508809,74.314215
+R07,Qadafi Stadium Main Gate,Ferozpur Road,8560,06:45,,
+R07,Arfa IT Tower,Model Town,8560,06:40,31.491869,74.314226
+R07,Qainchi Station,Amer Sadhu,8560,06:38,,
+R07,General Hospital,Amer Sadhu,8560,06:36,31.456796,74.350543
+R07,Chungi Amer Sadhu,Amer Sadhu,8560,06:35,,
+R07,Kumahan Stop,Kumahan Pind,8560,06:33,,
+R07,Atari Darbar,Pak Arab Society,8560,06:31,,
+R07,Nashtar Town,Nashtar Town,8560,06:29,,
+R07,Yuhanah Abad,Yuhanah Abad,8560,06:25,,
+R07,Gajoo Mattah,Gajoo Mattah,8560,06:23,,
+R08,Rehman Pura,Rehman Pura,8560,07:09,31.522756,74.319592
+R08,Shah Jamal,Shah Jamal Colony,8560,07:08,31.525535,74.320177
+R08,Ichhra Stop,Ichhra,8560,07:07,31.530555,74.319000
+R08,Shama Station,Shama Colony,8560,07:05,,
+R08,Abid Market Mazang,Mazang Chungi,8560,07:03,31.547234,74.315850
+R08,Lahore College,Shadman Colony,8560,07:01,31.538294,74.330494
+R08,China Chowk,Shadman Colony,8850,06:59,31.538294,74.330494
+R08,Bagh-e-Jinnah Stop,New Garden,8850,06:58,,
+R08,Patyala House,New Garden,8850,06:57,,
+R08,Shimmla Pahari,New Garden,8850,06:55,,
+R08,Haji Camp,Empress Road,8850,06:52,,
+R08,Kiran Hospital,Railway Colony,8850,06:50,,
+R08,Jaamia Naeemia,Garhi Shahu,8850,06:48,,
+R08,Cooper Store,Sultan Pura,8850,06:45,,
+R08,Begum Pura,Begum Pura,8850,06:43,,
+R08,Singh Pura,Begum Pura,8850,06:42,,
+R08,Ghaas Mandi,Begum Pura,8850,06:41,,
+R08,Shalamar Chowk,Shalimar,9380,06:40,31.587031,74.382118
+R08,Sukh Nehar,Baghbanpura,9380,06:38,31.584503,74.376665
+R08,Akhri Mint,Baghbanpura,9380,06:37,31.584503,74.376665
+R08,Dhobee Ghaat,Baghbanpura,9380,06:36,31.584503,74.376665
+R08,Darogha Wala,Baghbanpura,9380,06:35,31.587090,74.387794
+R08,Salamat Pura,Salamat Pura,9380,06:33,31.582972,74.386652
+R08,Nai Abadi,Harbans Pura,9740,06:32,31.563863,74.424791
+R08,Quaid-e-Azam Inter Change,Harbans Pura,9740,06:30,31.563863,74.424791
+R08,Harbans Pura,Fateh Garh,9740,06:25,31.570210,74.406049
+R08,Madina Colony Stop,Madina Colony,9380,06:24,,
+R08,Taj Bagh,Taj Bagh,9380,06:23,31.564314,74.418531
+R08,Fateh Garh Bridge,Fateh Garh,9380,06:22,31.570210,74.406049
+R08,Naya Pul,Fateh Garh,9380,06:21,31.570210,74.406049
+R08,Lal Pull,Nub Pura,9380,06:19,,
+R08,Jafari Pull Stop,Mughal Pura,9380,06:17,,
+R08,Mughal Pura,Mughal Pura,9380,06:15,,
+R09,Alrehman Garden Gate 2,Alrehman Garden,10030,06:42,,
+R09,Alrehman Garden Gate 1,Alrehman Garden,10030,06:40,,
+R09,Green City,Green City,10030,06:39,,
+R09,Phoolon Wala Chowk,Begum Kot,10030,06:37,31.615759,74.264691
+R09,Polka Chowk,Begum Kot,10030,06:35,31.615759,74.264691
+R09,Kot Abdul Malik,Jinnah Park,10030,06:33,31.623401,74.233962
+R09,National Town,National Town,10030,06:31,,
+R09,Baddu Pully,Jinnah Park,10030,06:30,,
+R09,Begum Kot Main Stop,Begum Kot,10030,06:28,31.613847,74.265718
+R09,Yousaf Park,Begum Kot,10030,06:26,31.613847,74.265718
+R09,Rustam Sohrab Factory,Begum Kot,10030,06:24,31.613847,74.265718
+R09,Total Pump Begum Kot,Begum Kot,10030,06:23,31.613847,74.265718
+R09,Jiya Moosa,Begum Kot,10030,06:21,31.613847,74.265718
+R09,Shahdarah More,Shahdara,10030,06:20,31.615272,74.290864
+R10,Farooqabad,Shahdara,10560,06:48,31.615272,74.290864
+R10,Shahdarah Thana,Shahdara,10560,06:45,31.615272,74.290864
+R10,Kot Shahabdin,Shahdara,10560,06:44,31.615272,74.290864
+R10,Shahdara Station,Shahdara,10560,06:43,31.615272,74.290864
+R10,Matches Factory,Imamia Colony,10560,06:41,,
+R10,Barkat Town,Imamia Colony,10560,06:40,,
+R10,Imamia Colony,Imamia Colony,10560,06:38,,
+R10,Feroz Wala Main Stop,Feroz Wala,10560,06:37,,
+R10,Feroz Wala Pump Stop,Feroz Wala,10560,06:36,,
+R10,Rachna Town Stop,Rachna Town,10560,06:35,,
+R10,Punjab College Rachna Town,Rachna Town,10560,06:34,,
+R10,Al Haq Garden,Rana Town,10560,06:33,31.636848,74.284203
+R10,Rana Town Main Stop,Rana Town,10560,06:32,31.636848,74.284203
+R10,Colony Stop,Rana Town,10560,06:31,31.636848,74.284203
+R10,Rana Town Toll Plaza,Rana Town,10560,06:30,31.636848,74.284203
+R10,Kala Shah Kaako,Kala Shah Kaako,12685,06:29,,
+R10,SA Garden,SA Garden,12685,06:27,,
+R10,Kacha Kotha,Kacha Kotha,12685,06:26,,
+R10,Etihad Chemical Factory,Ravi Rayan,12685,06:25,,
+R10,Ravi Rayan,Ravi Rayan,12685,06:23,,
+R10,Manno Stop,Muridkay,12685,06:20,,
+R10,Basra Colony,Muridkay,12685,06:18,,
+R10,THQ Hospital,Muridkay,12685,06:18,,
+R10,Siddique Sweets,Muridkay,12685,06:16,,
+R10,Bangla Pulli,Muridkay,12685,06:15,,
+R10,Gourmet Bakers,Muridkay,12685,06:13,,
+R10,Mujahid Hotel,Muridkay,12685,06:12,,
+R10,Narowal Chowk,Muridkay,12685,06:10,,
+R10,Dwaekay,Muridkay,12685,06:08,,
+R11,Main Campus,Raiwind Road,5720,07:15,31.462141,74.243808
+R11,Weekends,Weekends,3660,06:40,,
+R12,Clock Chowk,Bahria Town,8850,07:08,31.352848,74.168343
+R12,Bari Masjid Stop,Bahria Town,8850,07:05,31.352848,74.168343
+R12,McDonald Bahria Town,Bahria Town,8850,06:59,31.352848,74.168343
+R12,Bahria Town D Sector,Bahria Town,8850,06:55,31.352848,74.168343
+R12,Canal Garden,Canal Garden,8850,06:50,,
+R12,Sukh Chain Society,Sukh Chain Society,8850,06:50,,
+R12,Shah Kaam Chowk,Shah Kaam Chowk,8560,06:50,,
+R12,Jubilee Town,Jubilee Town,8560,06:49,31.407163,74.189896
+R12,Nespak Canal Road,Nespak Society,7200,06:46,,
+R12,Iqbal Avenue,Iqbal Avenue,7200,06:45,31.430269,74.217160
+R12,Aab Para Canal Road,Aab Para Canal Road,7200,06:40,,
+R12,Gulshan-e-Ehbab,Gulshan-e-Ahbab,7200,06:39,,
+R12,Rajput Town,Rajput Town,7200,06:36,31.451364,74.215586
+R12,Mohafiz Town,Bahria Town,7200,06:34,31.452973,74.218386
+R12,Attok Pump Eden Canal Villas,Eden Canal Villas,7200,06:32,31.458942,74.230726
+R12,Eden Canal Villas,Eden Canal Villas,7200,06:30,31.458942,74.230726
+R13,Javaid Nagar Stop,Javaid Nagar Sheikhupura Road,12920,06:50,,
+R13,Khan Pur Stop,Khan Pur Sheikhupura Road,12920,06:42,31.676960,74.095849
+R13,Total Pump Sheikhupura,Sheikhupura,12920,06:38,31.708528,73.986401
+R13,Gourmet Bakery Sheikhupura,Shahzad Park Sheikhupura,12920,06:34,31.711082,73.987434
+R13,Sam Nala,Sultan Pura Sheikhupura,12920,06:33,,
+R13,National Flour Mill,Sheikhupura,12920,06:32,31.708528,73.986401
+R13,Liaqat School,Sheikhupura,12920,06:28,31.708528,73.986401
+R13,Jinnah Park,Sheikhupura,12920,06:26,31.708528,73.986401
+R13,Dil Chowk Trauma Center,Sheikhupura,12920,06:24,31.708528,73.986401
+R13,Behari Colony Chowk,Sheikhupura,12920,06:20,31.708528,73.986401
+R13,S.P Chowk,Sheikhupura,12920,06:16,31.708528,73.986401
+R13,Nabi Pura,Sheikhupura,12920,06:15,31.708528,73.986401
+R13,New Civil Lines,Sheikhupura,12920,06:11,31.708528,73.986401
+R13,Kips College Sheikhupura,Sheikhupura,12920,06:10,31.708528,73.986401
+R13-A,Kot Abdul Maalik Toll Plaza,Motorway City,12920,06:55,,
+R13-A,Mughal Steel Stop,Sheikhupura,12920,06:50,31.708528,73.986401
+R13-A,Joyan Wala More,Sheikhupura,12920,06:39,31.708528,73.986401
+R13-A,Housing Colony Main Stop,Sheikhupura,12920,06:35,31.708528,73.986401
+R13-A,By Pass Sheikhupura,Sheikhupura,12920,06:34,31.708528,73.986401
+R13-A,Royal Palace Sheikhupura,Sheikhupura,12920,06:33,31.708528,73.986401
+R13-A,Batti Chowk Sheikhupura,Sheikhupura,12920,06:30,31.708528,73.986401
+R13-A,Sadar Chowk Sheikhupura,Sheikhupura,12920,06:29,31.708528,73.986401
+R13-A,Stadium Chowk Sheikhupura,Sheikhupura,12920,06:22,31.708528,73.986401
+R13-A,Allied Bank Stadium Branch,Sheikhupura,12920,06:20,31.708528,73.986401
+R13-A,NADRA Office Sheikhupura,Sheikhupura,12920,06:18,31.708528,73.986401
+R13-A,Nursery Stop Sheikhupura,Sheikhupura,12920,06:15,31.708528,73.986401
+R13-A,Maachhikey,Sheikhupura,12920,06:05,31.708528,73.986401
+R14,Mohafiz Town,Mohafiz Town Defence Road,2360,07:00,31.452973,74.218386
+R14,PSO Pump Naya Kahna,Naya Kahna,8560,07:11,,
+R14,Naya Kahna,Naya Kahna,8560,07:09,,
+R14,Porana Kahna,Porana Kahna,8560,07:06,,
+R14,Palm City Stop,Palm City Society,8560,07:04,,
+R14,Central Park Gate # 3,Central Park,8560,07:03,,
+R14,Central Park Gate # 1,Central Park,8560,07:01,,
+R14,Sooey Aasal,Sooey Aasal,10030,06:58,,
+R14,Mustafa Abad,Mustafa Abad,10030,06:51,,
+R14,Pakki Hawaili,Pakki Hawaili,11210,06:47,,
+R14,Wadana,Wadana,12100,06:44,31.198874,74.438455
+R14,Bhallo,Dipalpur By Pass,12100,06:41,,
+R14,Steel Bagh DHQ Hospital,Kasur City,12100,06:35,31.117514,74.447831
+R14,Zakki Adda,Kasur City,12100,06:33,31.117514,74.447831
+R14,Kachehri,Kasur City,12100,06:30,31.117514,74.447831
+R14,Museum,Kasur City,12100,06:28,31.117514,74.447831
+R14,Kamal Chishti More,Bangla Kamboan,12100,06:25,,
+R15,High School Raiwind,Raiwind,8850,07:18,31.250631,74.222205
+R15,Khara Chowk Raiwind,Raiwind,8850,07:15,31.250631,74.222205
+R15,Attok Pump Lahore Road,Raiwind,8850,07:12,31.250631,74.222205
+R15,Railway Phatic Round About,Raiwind,8850,07:10,31.250631,74.222205
+R15,Railway Station Raiwind,Raiwind,8850,07:08,31.250631,74.222205
+R15,Model Bazaar Raiwind,Raiwind,8850,07:05,31.250631,74.222205
+R15,Bhatti Chowk Raiwind,Raiwind,8850,07:02,31.250631,74.222205
+R15,Flyover Kot Radha Kishan Road,Flyover Raiwind,8850,07:00,31.256484,74.230914
+R15,Mohallah Islamabad,Mohallah Islamabad,8850,06:55,,
+SHQ,AlJalil Garden,AlJalil Garden,8500,06:55,,
+SHQ,Kot Noor Shah Stop,Kot Noor Shah,8500,06:54,31.590377,74.212920
+SHQ,Lahore Garden Stop,Lahore Garden Society,8500,06:50,,
+SHQ,Adams Housing Stop,Adams Housing Society,8500,06:48,,
+SHQ,Rana Bhatti Town Stop,Rana Bhatti Town,8500,06:44,,
+SHQ,Burj Attari Main Stop,Burj Attari,8500,06:43,31.572578,74.196626
+SHQ,Burj Attari (PSO Pump),Burj Attari,8500,06:40,31.572578,74.196626
+SHQ,AlRehman Garden Phase 7,AlRehman Garden,10250,06:39,,
+SHQ,Alnoor Orchid Stop,AlNoor Orchid,10250,06:37,,
+SHQ,Kalal Wala Stop,Kalal Wala,10250,06:35,,
+SHQ,Dhamkey,Dhamkey,10250,06:32,,
+SHQ,Malik Pur,Malik Pur,10250,06:30,,
+SHQ,Machhi Wal,Machhi Wal,10250,06:29,,
+SHQ,Taredy Wali (Masjid Stop),Taredy Wali,10250,06:27,,
+SHQ,Mandian Wali Stop,Mandian Wali,10250,06:24,,
+SHQ,Go Pump (Mandar Stop),Mandar Pind,10250,06:22,,
+SHQ,Bhoey Wal Stop,Bhoey Wal,10250,06:17,,
+SHQ,Saaju Wal Stop,Saaju Wal,10250,06:16,,
+SHQ,Total Pump,Sharaqpur,10250,06:15,31.461575,74.096599
+SHQ,Main Adda,Sharaqpur,10250,06:13,31.461575,74.096599
+SHQ,Cinema Stop,Sharaqpur,10250,06:12,31.461575,74.096599
+SHQ,Guard Stop,Sharaqpur,10250,06:11,31.461575,74.096599
+SHQ,Attock Pump,Sharaqpur,10250,06:10,31.461575,74.096599
